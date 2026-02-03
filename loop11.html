@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Dəyərin palendrom olub olmadığını yoxlayın: -->
+    <script>
+        let text = prompt("Test Texti Daxil Edin :");
+        let reverse = "";
+        for (let i = text.length - 1; i >= 0; i--) {
+            reversed += text[i];
+        }
+
+        if (text === reverse) {
+            console.log("Palindromdur");
+        } else {
+            console.log("Palindrom deyil");
+        }
+    </script>
+</body>
+
+</html>

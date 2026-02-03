@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- İstifadəçidən tam ədəd daxil etməsini xahiş edin.
+Bu ədədin rəqəmlərindən ibarət olan bütün ədədlərin cəmini hesablayın.
+Məsələn: 453 daxil edildikdə nəticə 4+5+3=12 olmalıdır. -->
+    <script>
+        let num = Number(prompt("Tam Eded Daxil Edin :"));
+        let teklik = 0;
+        let result = 0;
+        while (num > 0) {
+            teklik = num % 10;
+            result += teklik;
+            // num = num / 10;
+            num = Math.floor(num / 10);
+        }
+        console.log(result);
+
+    </script>
+</body>
+
+</html>

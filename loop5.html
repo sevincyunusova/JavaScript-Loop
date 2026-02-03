@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- İstifadəçinin daxil etdiyi ədədin bölünəni olan bütün üçrəqəmli ədədlərin cəmini hesablayan proqram yazın.
+ -->
+    <script>
+        let n = Number(prompt("Eded Daxil Edin :"));
+        let num = 100;
+        let sum = 0;
+        while(num < 1000){
+            if(num % n === 0 ){
+                sum+=num;
+            }
+            num++
+        }
+        console.log(sum);
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Mətndə rəqəmlərin olub olmadığını yoxlayan proqram yazın.
+İstifadəçidən mətn daxil etməsini tələb edən və mətndə rəqəmlərin
+olub-olmaması barədə konsola mesaj çıxaran proqram tərtib edin.
+ -->
+<script>
+    let text = prompt("Metn Daxil Edin :");
+    let nums = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
+    let i = 0;
+    let result = "Reqem yoxdur";
+    for( let i = 0 ; i<text.length ; i++){
+        if(nums.includes(text[i])){
+            result = "Reqem var";
+            break;
+        }
+        console.log(result);
+        
+    }
+</script>
+</body>
+</html>

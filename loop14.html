@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Istifadəçidən ədəd daxil etməsini tələb edin və həmin ədədin bütün bölənlərini azalan sıra ilə konsola çıxarın.
+Məsələn: 12 daxil edildikdə 12, 6, 4, 3, 2, 1 göstərilməlidir. -->
+<script>
+    let num = Number(prompt("Eded Daxil Edin :"));
+    while(num>0){
+        if(num % (num-1) === 0){
+            console.log(num-1);
+            
+        }
+        num--
+    }
+</script>
+</body>
+</html>
